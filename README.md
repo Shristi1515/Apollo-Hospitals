@@ -146,6 +146,6 @@ It provides a data-driven foundation for improving patient attendance, doctor ut
 
 ---
 
-## Link to the .ipynb
+## Link to the .ipynb file
 
 https://colab.research.google.com/drive/1dUBywMCmbjm-uVpxCqAtYX4F3h172pp_?usp=sharing
