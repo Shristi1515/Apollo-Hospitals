@@ -145,3 +145,7 @@ This project demonstrates how Python-based exploratory data analysis can be used
 It provides a data-driven foundation for improving patient attendance, doctor utilisation, appointment scheduling, and hospital operational efficiency.
 
 ---
+
+## Link to the .ipynb
+
+https://colab.research.google.com/drive/1dUBywMCmbjm-uVpxCqAtYX4F3h172pp_?usp=sharing
